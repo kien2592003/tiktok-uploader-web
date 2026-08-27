@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Video Auto Uploader</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .container {
+            max-width: 600px;
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        h1 {
+            color: #fe2c55;
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #a0a0a0;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .features {
+            text-align: left;
+            margin: 20px 0 40px 0;
+            padding: 0;
+            list-style: none;
+        }
+        .features li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            align-items: center;
+        }
+        .features li::before {
+            content: "✓";
+            color: #2e7d32;
+            font-weight: bold;
+            margin-right: 15px;
+            font-size: 18px;
+        }
+        .footer-links {
+            margin-top: 30px;
+            font-size: 14px;
+        }
+        .footer-links a {
+            color: #fe2c55;
+            text-decoration: none;
+            margin: 0 15px;
+            transition: opacity 0.2s;
+        }
+        .footer-links a:hover {
+            opacity: 0.8;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>TikTok Video Auto Uploader</h1>
+        <p>Giải pháp tự động hóa đẩy video trực tiếp vào hộp thư TikTok Draft của nhà sáng tạo nội dung, giúp tối ưu hóa quy trình hậu kỳ và đăng bài.</p>
+        
+        <ul class="features">
+            <li>Tích hợp trực tiếp với TikTok Content Posting API.</li>
+            <li>Hỗ trợ xác thực bảo mật chuẩn OAuth2 với cơ chế PKCE.</li>
+            <li>Tải lên video định dạng MP4 với kích thước tối đa lên đến 1GB.</li>
+            <li>Lưu trữ cục bộ thông tin xác thực an toàn, không qua máy chủ trung gian.</li>
+        </ul>
+        
+        <div class="footer-links">
+            <a href="terms.html">Terms of Service (Điều khoản)</a>
+            <a href="privacy.html">Privacy Policy (Chính sách bảo mật)</a>
+        </div>
+    </div>
+</body>
+</html>
